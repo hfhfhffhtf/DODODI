@@ -1,0 +1,6 @@
+{
+  "name": "Vintage Mee Shirt",
+  "description": "Curated digital gallery and marketplace for authentic vintage football kits.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

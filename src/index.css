@@ -1,0 +1,116 @@
+@import url('https://fonts.googleapis.com/css2?family=Anybody:ital,wght@0,300;0,400;0,500;0,700;0,900;1,400&family=Hanken+Grotesk:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+  --font-display-xl: "Anybody", "Inter", sans-serif;
+  --font-label-mono: "JetBrains Mono", monospace;
+  --color-[#e9c176]: #e9c176;
+}
+
+@layer base {
+  body {
+    background: radial-gradient(circle at 0% 0%, #312e81 0%, transparent 45%),
+                radial-gradient(circle at 100% 100%, #581c87 0%, transparent 45%),
+                radial-gradient(circle at 100% 0%, #1e1b4b 0%, transparent 55%),
+                #0f172a;
+    background-attachment: fixed;
+    color: #f8fafc;
+    font-family: var(--font-sans);
+    overflow-x: hidden;
+  }
+}
+
+/* Custom Design System Classes */
+
+.glass-panel {
+  background: rgba(255, 255, 255, 0.04);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.3);
+}
+
+.archive-card {
+  background: rgba(255, 255, 255, 0.03);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+  border-radius: 20px;
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.archive-card:hover {
+  transform: translateY(-6px);
+  background: rgba(255, 255, 255, 0.07);
+  border-color: rgba(99, 102, 241, 0.4);
+  box-shadow: 0 20px 40px -10px rgba(99, 102, 241, 0.25);
+}
+
+.pitch-glow {
+  background: radial-gradient(circle at 50% -20%, rgba(16, 185, 129, 0.15) 0%, rgba(15, 23, 42, 0) 60%);
+}
+
+.gold-glow {
+  background: radial-gradient(circle at 50% -20%, rgba(233, 193, 118, 0.15) 0%, rgba(15, 23, 42, 0) 60%);
+}
+
+.indigo-glow {
+  background: radial-gradient(circle at 50% -20%, rgba(99, 102, 241, 0.2) 0%, rgba(15, 23, 42, 0) 60%);
+}
+
+.violet-glow {
+  background: radial-gradient(circle at 50% -20%, rgba(168, 85, 247, 0.2) 0%, rgba(15, 23, 42, 0) 60%);
+}
+
+/* Translucent inputs & select dropdown overrides */
+input[type="text"],
+input[type="checkbox"],
+input[type="range"],
+select,
+textarea {
+  background-color: rgba(255, 255, 255, 0.04) !important;
+  backdrop-filter: blur(8px) !important;
+  -webkit-backdrop-filter: blur(8px) !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #f8fafc !important;
+}
+
+input[type="text"]:focus,
+select:focus,
+textarea:focus {
+  border-color: rgba(99, 102, 241, 0.4) !important;
+  box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.15) !important;
+  outline: none;
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-10px) rotate(1deg);
+  }
+}
+
+.float-animation {
+  animation: float 6s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #131313;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #262626;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #e9c176;
+}
